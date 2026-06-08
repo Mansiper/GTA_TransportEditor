@@ -1,0 +1,236 @@
+#Устроено по принципу простого ini-файла.
+#Перенос на слудующую строку - символ '#'
+#Текст справки должен быть записан 'внутри одинарных кавычек'!
+[GTA III]
+Mass=' Масса# X=[1.0; 50000.0] кг'
+Dimensions.x=' Длина# X=[0.0; 20.0] м'
+Dimensions.y=' Ширина# X=[0.0; 20.0] м'
+Dimensions.z=' Высота# X=[0.0; 20.0] м'
+Centre Of Mass.x=' Центр масс (смещение по длине)# X=[-10.0; 10.0] ед.'
+Centre Of Mass.y=' Центр масс (смещение по ширине)# X=[-10.0; 10.0] ед.'
+Centre Of Mass.z=' Центр масс (смещение по высоте)# X=[-10.0; 10.0] ед.'
+Percent Submerged=' Погружаемость в воду# X=[10; 120] %'
+Traction Multiplier=' Множитель тяги# X=[0.5; 2.0] ед.'
+Traction Loss=' Потеря тяги# X=[0.0; 1.0] ед.'
+Traction Bias=' Уклон тяги# X=[0.0; 1.0] ед.'
+Number Of Gears=' Количество передач# X=[1; 4] ед.'
+Max Velocity=' Максимальная скорость# X=[5.0; 150.0] км/ч'
+Engine Acceleration=' Ускорение двигателя# X=[0.1; 10.0] м/с^2'
+Drive Type=' Привод# X=F, R, 4# F - передний# R - задний# 4 - полный'
+Engine Type=' Тип двигателя# X=P, D, E# P - бензиновый# D - дизельный# E - электрический'
+Brake Deceleration=' Замедление при торможении# X=[0.1; 10.0] м/с^2'
+Brake Bias=' Занос при торможении# X=[0.0; 1.0] м/с^2'
+ABS=' АБС - АнтиБлокировочная Система# X=[0; 1]# 0 - нет, 1 - есть'
+Steering Lock=' Ограничитель поворота колёс# X=[10.0; 40.0] ед.'
+Force Level=' Жёсткость подвески# X=не L, M, H# L - низкий уровень# M - средний уровень# H - высокий уровень'
+Damping Level=' Уровень амортизации# X=не L, M, H# L - низкий уровень# M - средний уровень# H - высокий уровень'
+Seat Offset Distance=' Ped seat position offset towards centre# of car# X=?'
+Collision Damage Multiplier=' Множитель повреждений при ударе# X=[0.2; 5.0] ед.'
+Monetary Value=' Оценка стоймости# X=[1; 100000] $'
+Suspension Upper Limit=' Верхний предел подвески# X=?'
+Suspension Lower Limit=' Нижний предел подвески# X=?'
+Suspension Bias Between Front And Rear=' Смещение при зависании (между передом# и задом)# X=[0.0; 1.0] ед.# 0.5 - нет смещения'
+Flags=' Флаги (в шестнадцатиричном виде!)# Число №1: 1-1G_BOOST  2-2G_BOOST#4-REV_BONNET  8-HANGING_BOOT# Число №2: 1-NO_DOORS  2-IS_VAN  4-IS_BUS#8-IS_LOW# Число №3: 1-DBL_EXHAUST  2-TAILGATE_BOOT#4-NOSWING_BOOT  8-NONPLAYER_STABILISER# Число №4: 1-NEUTRALHANDLING#2-HAS_NO_ROOF  4-IS_BIG#8-HALOGEN_LIGHTS'
+Front Lights=' Свет передних фар# X=[0; 3]# 0 - дальний, 1 - слабый# 2 - сильный, 3 - высокий'
+Rear Lights=' Свет задних фар# X=[0; 3]# 0 - дальний, 1 - слабый# 2 - сильный, 3 - высокий'
+[GTA VC]
+Mass=' Масса# X=[1.0; 50000.0] кг'
+Dimensions.x=' Длина# X=[0.0; 20.0] м'
+Dimensions.y=' Ширина# X=[0.0; 20.0] м'
+Dimensions.z=' Высота# X=[0.0; 20.0] м'
+Centre Of Mass.x=' Центр масс (смещение по длине)# X=[-10.0; 10.0] ед.'
+Centre Of Mass.y=' Центр масс (смещение по ширине)# X=[-10.0; 10.0] ед.'
+Centre Of Mass.z=' Центр масс (смещение по высоте)# X=[-10.0; 10.0] ед.'
+Percent Submerged=' Погружаемость в воду# X=[10; 120] %'
+Traction Multiplier=' Множитель тяги# X=[0.5; 2.0] ед.'
+Traction Loss=' Потеря тяги# X=[0.0; 1.0] ед.'
+Traction Bias=' Уклон тяги# X=[0.0; 1.0] ед.'
+Number Of Gears=' Количество передач# X=[1; 4] ед.'
+Max Velocity=' Максимальная скорость# X=[5.0; 150.0] км/ч'
+Engine Acceleration=' Ускорение двигателя# X=[0.1; 10.0] м/с^2'
+Drive Type=' Привод# X=F, R, 4# F - передний# R - задний# 4 - полный'
+Engine Type=' Тип двигателя# X=P, D, E# P - бензиновый# D - дизельный# E - электрический'
+Brake Deceleration=' Замедление при торможении# X=[0.1; 10.0] м/с^2'
+Brake Bias=' Занос при торможении# X=[0.0; 1.0] м/с^2'
+ABS=' АБС - АнтиБлокировочная Система# X=[0; 1]# 0 - нет, 1 - есть'
+Steering Lock=' Ограничитель поворота колёс# X=[10.0; 40.0] ед.'
+Force Level=' Жёсткость подвески# X=не L, M, H# L - низкий уровень# M - средний уровень# H - высокий уровень'
+Damping Level=' Уровень амортизации# X=не L, M, H# L - низкий уровень# M - средний уровень# H - высокий уровень'
+Seat Offset Distance=' Ped seat position offset towards centre of car# X=?'
+Collision Damage Multiplier=' Множитель повреждений при ударе# X=[0.2; 5.0] ед.'
+Monetary Value=' Оценка стоймости# X=[1; 100000] $'
+Suspension Upper Limit=' Верхний предел подвески# X=?'
+Suspension Lower Limit=' Нижний предел подвески# X=?'
+Suspension Bias Between Front And Rear=' Смещение при зависании (между передом# и задом)# X=[0.0; 1.0] ед.# 0.5 - нет смещения'
+Anti-dive Multiplier=' Множитель выталкивающей силы# X=[0.0; 1.0] ед.'
+Flags=' Флаги (в шестнадцатиричном виде!)# Число №1: 1-1G_BOOST 2-2G_BOOST 4-REV_BONNET 8-HANGING_BOOT# Число №2: 1-NO_DOORS 2-IS_VAN 4-IS_BUS 8-IS_LOW# Число №3: 1-DBL_EXHAUST 2-TAILGATE_BOOT 4-NOSWING_BOOT 8-NONPLAYER_STABILISER# Число №4: 1-NEUTRALHANDLING 2-HAS_NO_ROOF 4-IS_BIG 8-HALOGEN_LIGHTS# Число №5: 1-IS_BIKE 2-IS_HELI 4-IS_PLANE 8-IS_BOAT# Число №6: 1-NO_EXHAUST 2-REARWHEEL_1ST 4-HANDBRAKE_TYRE 8-SIT_IN_BOAT# Число №7: 1-FAT_REARW 2-NARROW_FRONTW 4-GOOD_INSAND'
+Front Lights=' Свет передних фар# X=[0; 3]# 0 - дальний, 1 - слабый# 2 - сильный, 3 - высокий'
+Rear Lights=' Свет задних фар# X=[0; 3]# 0 - дальний, 1 - слабый# 2 - сильный, 3 - высокий'
+[GTA VC voda]
+ThrustY=
+ThrustZ=
+ThrustAppZ=
+AqPlaneForce=
+AqPlaneLimit=
+AqPlaneOffset=
+WaveAudioMult=
+MoveResX=
+MoveResY=
+MoveResZ=
+TurnResX=
+TurnResY=
+TurnResZ=
+Look_L_R_BehindCamHeight=
+[GTA VC moto]
+LeanFwdCOM=
+LeanFwdForce=
+LeanBakCOM=
+LeanBackForce=
+MaxLean=
+FullAnimLean=
+DesLean=
+SpeedSteer=
+SlipSteer=
+NoPlayerCOMz=
+WheelieAng=
+StoppieAng=
+WheelieSteer=
+WheelieStabMult=
+StoppieStabMult=
+[GTA VC avia]
+Thrust=
+ThrustFallOff=
+Yaw=
+YawStab=
+SideSlip=
+Roll=
+RollStab=
+Pitch=
+PitchStab=
+FormLift=
+AttackLift=
+MoveRes=
+TurnRes.x=
+TurnRes.y=
+TurnRes.z=
+SpeedRes.x=
+SpeedRes.y=
+SpeedRes.z=
+[GTA SA]
+[GTA IV]
+Mass=
+Drag Mult=
+Percent Submerged=
+Centre Of Mass.x=
+Centre Of Mass.y=
+Centre Of Mass.z=
+Drive Bias=
+Drive Gears=
+Drive Force=
+Drive Inertia=
+V=
+Brake Force=
+Brake Bias=
+Steering Lock=
+Traction Curve Max=
+Traction Curve Min=
+Traction Curve Lateral=
+Traction Curve Longitudinal=
+Traction Spring Delta Max=
+Traction Bias=
+Suspension Force=
+Suspension Comp Damp=
+Suspension Rebound Damp=
+Suspension Upper Limit=
+Suspension Lower Limit=
+Suspension Raise=
+Suspension Bias=
+Collision Damage Mult=
+Weapon Damage Mult=
+Deformation Damage Mult=
+Engine Damage Mult=
+Seat Offset Dist=
+Monetary Value=
+Model Flags=
+Handling Flags=
+Anim Group Type=
+[GTA IV voda]
+BBoxFwd=
+BBoxBack=
+BBoxSide=
+SampleTop=
+SampleBottom=
+AqPlaneForce=
+AqPlaneWfMult=
+AqPlaneWfCap=
+AqPlaneWfApp=
+RudderF=
+RudderOSet=
+WaveAudioMult=
+MoveResXY=
+MoveResZUp=
+MoveResZDown=
+TurnResX=
+TurnResY=
+TurnResZ=
+Look_L_R_BehindCamHeight=
+[GTA IV moto]
+LeanFwdCOM=
+LeanFwdForce=
+LeanBakCOM=
+LeanBackForce=
+MaxLean=
+FullAnimLean=
+DesLean=
+StickLean=
+BrakeStabil=
+InAirSteer=
+WheelieAng=
+StoppieAng=
+WheelieSteer=
+WheelieStabMult=
+StoppieStabMult=
+[GTA IV avia]
+Thrust=
+ThrustFallOff=
+ThrustVec=
+Yaw=
+YawStab=
+SideSlip=
+Roll=
+RollStab=
+Pitch=
+PitchStab=
+FormLift=
+AttackLift=
+GearUpR=
+WindMult=
+GearDownL=
+MoveRe=
+TurnRes.x=
+TurnRes.y=
+TurnRes.z=
+SpeedRes.x=
+SpeedRes.y=
+SpeedRes.z=
+[GTA IV anim]
+Enter1=
+Enter2=
+Jack1=
+Jack2=
+Drive1=
+Drive2=
+GetInTime=
+JumpOutTime=
+GetOutTime=
+JkdOutTime=
+FallTime=
+OpenOutStart=
+OpenOutStop=
+CloseInStart=
+CloseInStop=
+OpenInStart=
+OpenInStop=
+CloseOutStart=
+CloseOutStop=
+SpecialFlag=
